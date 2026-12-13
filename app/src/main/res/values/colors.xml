@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="kb_background">#121417</color>
+    <color name="kb_toolbar_bg">#181B20</color>
+    <color name="key_normal_bg">#262A32</color>
+    <color name="key_normal_pressed">#3A404C</color>
+    <color name="key_special_bg">#1B1E24</color>
+    <color name="key_special_pressed">#2D323C</color>
+    <color name="key_accent_bg">#2563EB</color>
+    <color name="key_accent_pressed">#1D4ED8</color>
+    <color name="toggle_on_bg">#16A34A</color>
+    <color name="toggle_off_bg">#374151</color>
+    <color name="text_primary">#F3F4F6</color>
+    <color name="text_secondary">#9CA3AF</color>
+</resources>

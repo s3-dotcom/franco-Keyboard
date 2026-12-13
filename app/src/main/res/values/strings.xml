@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">كيبورد فرنكو</string>
+    <string name="keyboard_name">كيبورد فرنكو الذكي</string>
+    <string name="subtype_ar_franco">العربية (تحويل فرنكو)</string>
+</resources>
