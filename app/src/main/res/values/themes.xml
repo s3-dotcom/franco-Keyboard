@@ -1,9 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <style name="Theme.FrancoKeyboard" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+    <style name="Theme.FrancoKeyboard" parent="Theme.AppCompat.DayNight.NoActionBar">
         <item name="colorPrimary">#2563EB</item>
-        <item name="colorPrimaryVariant">#1D4ED8</item>
-        <item name="colorOnPrimary">#FFFFFF</item>
-        <item name="android:statusBarColor">#121417</item>
+        <item name="colorPrimaryDark">#1B1C1F</item>
+        <item name="colorAccent">#3B82F6</item>
+        <item name="android:statusBarColor">#1B1C1F</item>
+        <item name="android:navigationBarColor">#1B1C1F</item>
     </style>
 </resources>
